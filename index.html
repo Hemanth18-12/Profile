@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hemanth | Frontend Developer & UI Designer</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Floating Navbar -->
+    <nav class="navbar">
+        <a href="#hero" class="nav-logo">H.</a>
+        <div class="nav-links">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#portfolio" class="nav-link">Portfolio</a>
+            <a href="#contact" class="nav-btn">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h4 class="greeting">Hi, I am</h4>
+            <h1 class="name">Hemanth</h1>
+            <p class="role">Frontend Developer & UI Designer</p>
+            <p class="bio">I design and build immersive, responsive, and performance-optimized digital experiences. Turning creative ideas into clean, scalable code is what I do best.</p>
+            
+            <div class="social-links">
+                <a href="#" class="social-icon magnetic"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon magnetic"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="social-icon magnetic"><i class="fa-brands fa-dribbble"></i></a>
+            </div>
+            
+            <a href="#portfolio" class="cta-btn magnetic">View My Work</a>
+        </div>
+        <div class="hero-image-wrapper">
+            <div class="glass-bg"></div>
+            <img src="photo.jpg" alt="Hemanth" class="hero-img">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-header">
+            <h2 class="section-title">Explore My Expertise</h2>
+            <div class="title-line"></div>
+        </div>
+        <div class="about-grid">
+            <div class="about-card glass-panel tilt">
+                <i class="fa-solid fa-pen-nib"></i>
+                <h3>Design</h3>
+                <p>I create clean and modern user interface designs with a focus on usability, visual balance, and responsive layouts to ensure every design is intuitive and visually appealing.</p>
+            </div>
+            <div class="about-card glass-panel tilt">
+                <i class="fa-solid fa-code"></i>
+                <h3>Development</h3>
+                <p>I develop responsive, functional websites using modern HTML, CSS, and JS, transforming interactive web experiences into high-quality, efficient, and well-structured code.</p>
+            </div>
+            <div class="about-card glass-panel tilt">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <h3>Maintenance</h3>
+                <p>I maintain and improve web applications by fixing issues, optimizing performance, and seamlessly updating content to ensure long-term reliability.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-header">
+            <h2 class="section-title">Tech Stack</h2>
+            <div class="title-line"></div>
+        </div>
+        
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3>Using Now</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="fa-brands fa-html5" style="color: #E34F26;"></i> HTML5</span>
+                    <span class="skill-tag"><i class="fa-brands fa-css3-alt" style="color: #1572B6;"></i> CSS3</span>
+                    <span class="skill-tag"><i class="fa-brands fa-figma" style="color: #F24E1E;"></i> Figma</span>
+                    <span class="skill-tag"><i class="fa-brands fa-git-alt" style="color: #F05032;"></i> Git</span>
+                    <span class="skill-tag"><i class="fa-brands fa-github"></i> GitHub</span>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>Learning</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="fa-solid fa-database" style="color: #F29111;"></i> Database</span>
+                    <span class="skill-tag"><i class="fa-brands fa-js" style="color: #F7DF1E;"></i> TypeScript</span>
+                    <span class="skill-tag"><i class="fa-solid fa-brain" style="color: #9d4edd;"></i> DSA</span>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>Other Skills</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="fa-solid fa-c" style="color: #00599C;"></i> C</span>
+                    <span class="skill-tag"><i class="fa-brands fa-cuttlefish" style="color: #00599C;"></i> C++</span>
+                    <span class="skill-tag"><i class="fa-brands fa-java" style="color: #007396;"></i> Java</span>
+                    <span class="skill-tag"><i class="fa-brands fa-js" style="color: #F7DF1E;"></i> JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-header">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="title-line"></div>
+        </div>
+
+        <div class="project-grid">
+            <!-- Project 1 -->
+            <div class="project-card tilt" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+                <div class="project-img">
+                    <img src="portfolia/proj1.png" alt="Human Motion Detection">
+                </div>
+                <div class="project-info">
+                    <h3>Human Motion — Cricket Pose Detection</h3>
+                    <p>An AI-powered system that detects and analyzes the batting pose of a cricket player in real-time using computer vision. Built to identify body keypoints and classify batting stances for performance analysis.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>Deep Learning</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="project-card tilt" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+                <div class="project-img">
+                    <img src="portfolia/proj2.png" alt="Event Pro Platform">
+                </div>
+                <div class="project-info">
+                    <h3>Event Pro — Event Management Platform</h3>
+                    <p>A full-stack web application for managing events like weddings, birthday parties, and corporate functions. Features include event booking, vendor management, guest lists, and a beautiful UI for browsing packages.</p>
+                    <div class="project-tech">
+                        <span>React</span><span>Firebase</span><span>JavaScript</span><span>CSS</span>
+                    </div>
+                </div>
+            </div>
+
+             <!-- Project 3 -->
+             <div class="project-card tilt" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+                <div class="project-img">
+                    <img src="portfolia/proj3.png" alt="AI Expense Tracker">
+                </div>
+                <div class="project-info">
+                    <h3>SpendSense — AI Expense Tracker</h3>
+                    <p>A smart personal finance dashboard that categorizes spending habits and provides AI-driven financial insights. Features interactive charts and natural language query support to analyze monthly budgets.</p>
+                    <div class="project-tech">
+                        <span>React</span><span>Chart.js</span><span>OpenAI API</span><span>Node.js</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card tilt" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+                <div class="project-img">
+                    <img src="portfolia/proj4.png" alt="Sentiment Analysis">
+                </div>
+                <div class="project-info">
+                    <h3>Social Pulse — Twitter Sentiment Analysis</h3>
+                    <p>A machine learning pipeline that extracts real-time tweets, performs sentiment classification, and visualizes public opinion trends on trending topics. Deployed as an interactive web app.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>NLP</span><span>Streamlit</span><span>Pandas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="title-line"></div>
+        </div>
+        <div class="contact-wrapper glass-panel">
+            <form class="contact-form">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Enter Your Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Enter Your Email" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="phone" placeholder="Phone Number">
+                </div>
+                <div class="input-group">
+                    <textarea id="message" rows="5" placeholder="Your Message / Feedback" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn magnetic">Send Message</button>
+                <div class="success-message">✅ Successfully Submitted!</div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-regular fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2026 Hemanth. All Rights Reserved.</p>
+            <a href="#hero" class="back-to-top">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
